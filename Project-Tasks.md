@@ -8,10 +8,10 @@
      * Picker
       * Carrier
   * Design Animals
-   * Decide on animal to model
+    * Decide on animal to model
   * Design People
-   * Worker
-   * Visitor
+    * Worker
+     * Visitor
 
 * Message passing among robots
  * Implement stage subscriber
