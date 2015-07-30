@@ -11,3 +11,5 @@ Meeting minutes - 30/7/2015 (Dhansit not present)
 - Starting the Microsoft project tasks
 - Refining tasks further; each lower level point is a single task doable by 1 person in short time span
 - Decided team name "Sam's Sheeps"
+- Start Project work and beginning the 3 planning tasks
+- Starting the 3 plan tasks at 1.17pm as group of 7
