@@ -1,20 +1,20 @@
 * Design project architecture 
-    * Draw class diagram
+ * Draw class diagram
 
 * Implement individual robotic nodes
-    * Create robot superclass with a generic publisher
-    * Design robot casts with specific publisher (Template method?)
-    		* Design Harvesting robots
-        		* Picker
-        		* Carrier
-    		* Design Animals
-        		* Decide on animal to model
-    		* Design People
-        		* Worker
-        		* Visitor
+ * Create robot superclass with a generic publisher
+ * Design robot casts with specific publisher (Template method?)
+  * Design Harvesting robots
+   * Picker
+   * Carrier
+  * Design Animals
+   * Decide on animal to model
+  * Design People
+   * Worker
+   * Visitor
 
 * Message passing among robots
-    	* Implement stage subscriber
+ * Implement stage subscriber
     	* Implement subscriber/publisher commands in each robot
     	* Setup roscore, run publisher & subscriber
 
