@@ -5,3 +5,12 @@ Meeting minutes - 27/7/2015
 -	Project plan to be sorted out next meeting
 -	Thursday to be next meetup time
 
+Meeting minutes - 30/7/2015
+-       
+-       
+-       
+-       
+-       
+v
+-       
+
