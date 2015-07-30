@@ -1,18 +1,13 @@
 Meeting minutes - 27/7/2015
--	Everyone should get Linux and ROS working
--	No subgroup structure
--	Sam/Logan working on robot messaging (tentative)
--	Project plan to be sorted out next meeting
--	Thursday to be next meetup time
+- Everyone should get Linux and ROS working
+- No subgroup structure
+- Sam/Logan working on robot messaging (tentative)
+- Project plan to be sorted out next meeting
+- Thursday to be next meetup time
 
 Meeting minutes - 30/7/2015 (Dhansit not present)
--       Talked about what tasks need to be set and worked out a general structure
--       Refined the tasks further, changing from a goal level to more implementation goals-> tasks
--       Starting the Microsoft project tasks
--       Refining tasks further; each lower level point is a single task doable by 1 person in short time span
--       Decided team name "Sam's Sheeps"
--       
--       
--       
--       
--       
+- Talked about what tasks need to be set and worked out a general structure
+- Refined the tasks further, changing from a goal level to more implementation goals-> tasks
+- Starting the Microsoft project tasks
+- Refining tasks further; each lower level point is a single task doable by 1 person in short time span
+- Decided team name "Sam's Sheeps"
