@@ -15,8 +15,8 @@
 
 * Message passing among robots
  * Implement stage subscriber
-    	* Implement subscriber/publisher commands in each robot
-    	* Setup roscore, run publisher & subscriber
+ * Implement subscriber/publisher commands in each robot
+ * Setup roscore, run publisher & subscriber
 
 * Simulating the environment where the robots operate
     	* Create worldfile to be used
