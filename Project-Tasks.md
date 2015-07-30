@@ -26,3 +26,4 @@
 * Creating test cases to demonstrate the features of your simulator
     * Determine test cases
         * Implement test cases
+        * Run tests
