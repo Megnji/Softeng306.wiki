@@ -1,9 +1,9 @@
 * Design project architecture 
-	* Draw class diagram
+    * Draw class diagram
 
 * Implement individual robotic nodes
-    	* Create robot superclass with a generic publisher
-    	* Design robot casts with specific publisher (Template method?)
+    * Create robot superclass with a generic publisher
+    * Design robot casts with specific publisher (Template method?)
     		* Design Harvesting robots
         		* Picker
         		* Carrier
