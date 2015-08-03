@@ -5,7 +5,7 @@ Meeting minutes - 27/7/2015
 - Project plan to be sorted out next meeting
 - Thursday to be next meet-up time
 
-Meeting minutes - 30/7/2015 (Dhansit not present)
+Meeting minutes - 30/7/2015 (Dhansit absent)
 - Talked about what tasks need to be set and worked out a general structure
 - Refined the tasks further, changing from a goal level to more implementation goals-> tasks
 - Starting the Microsoft project tasks
@@ -18,3 +18,7 @@ Meeting minutes - 30/7/2015 (Dhansit not present)
 - Working on ROS tutorials and initial attempts at robot creation to be started and alpha style version to be possible after weekend
 - Dependencies to be worked on followed by gantt chart
 - Next meet-up Monday 3rd
+
+Meeting minutes - 03/08/2015 (Bill, Logan and Zhe absent)
+- Discussed whether or not to have a master node. Decided that all nodes will communicate and independently make decisions.
+- Discussed having a separate node for simulating the environment. We may have to ....
