@@ -1,1 +1,1 @@
-Welcome to the Softeng306 wiki!
+Welcome to the Softeng306 wiki! Major Players are way better than us
